@@ -17,7 +17,7 @@ const activities = [
     dateLabel: '2026.12.21',
     category: 'service',
     title: '온누리상품권 전달식',
-    summary: '첫 봉사 \'어르신 생신상 챙겨드리기\' · 지역 업체·단체 12곳이 찬조로 함께했습니다',
+    summary: '첫 봉사 \'어르신 생신상 챙겨드리기\' · 지역 업체·단체 13곳이 찬조로 함께했습니다',
     href: 'jeondal-2026.html',
     image: 'instagram-media/jeondal-card.jpg'
   },
